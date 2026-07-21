@@ -1,0 +1,58 @@
+import type { ServiceItem } from "@/types/content";
+
+export const services: ServiceItem[] = [
+  {
+    id: "land-acquisition",
+    index: "01",
+    title: "Land Acquisition",
+    summary: "Identifying the ground worth building on.",
+    body: "Every SVG landmark begins years before the first foundation is poured — with rigorous due diligence on title, zoning, connectivity and long-term growth corridors across Greater Noida and Noida.",
+    image: "/images/value-integrity.jpg",
+    points: ["Title & legal due diligence", "Zoning & FAR analysis", "Growth-corridor mapping", "Authority liaison (GNIDA / Noida Authority)"],
+  },
+  {
+    id: "project-development",
+    index: "02",
+    title: "Project Development",
+    summary: "Turning approved land into an approved vision.",
+    body: "Our development team translates market research and architectural planning into a project brief that balances commercial viability with design integrity — before a single drawing is finalized.",
+    image: "/images/service-leasing.jpg",
+    points: ["Feasibility & market study", "Master planning", "Architect & consultant selection", "Statutory approvals"],
+  },
+  {
+    id: "construction",
+    index: "03",
+    title: "Construction",
+    summary: "Where 'On Time. Every Time.' is proven.",
+    body: "Execution is monitored on a weekly cadence against a published schedule. Materials, contractors and site safety are held to a single standard across every SVG site — no exceptions for scale.",
+    image: "/images/service-construction.jpg",
+    points: ["Weekly schedule audits", "Quality & safety compliance", "Vendor & material certification", "RERA-aligned reporting"],
+  },
+  {
+    id: "commercial-leasing",
+    index: "04",
+    title: "Commercial Leasing",
+    summary: "Filling landmarks with the right tenants.",
+    body: "From India Expo Plaza's retail and entertainment mix to the office suites at SVG Town Square, our leasing team curates a tenant fabric designed to keep every development thriving long after handover.",
+    image: "/images/gallery-interior1.jpg",
+    points: ["Tenant curation & mix planning", "Lease structuring & negotiation", "Fit-out coordination", "Ongoing occupancy management"],
+  },
+  {
+    id: "investment-advisory",
+    index: "05",
+    title: "Investment Advisory",
+    summary: "Guidance built on twelve delivered addresses.",
+    body: "We advise investors and homebuyers with the same transparency we build with — clear timelines, realistic returns, and honest answers about risk, backed by a track record you can visit in person.",
+    image: "/images/media-press.jpg",
+    points: ["Portfolio & timing guidance", "Transparent pricing & payment plans", "RERA documentation support", "Post-investment reporting"],
+  },
+  {
+    id: "property-management",
+    index: "06",
+    title: "Property Management",
+    summary: "The promise doesn't end at handover.",
+    body: "Facility upkeep, tenant support and asset performance are managed in-house after delivery — because a landmark's reputation is built in the years after the ribbon is cut, not just on launch day.",
+    image: "/images/careers-office.jpg",
+    points: ["Facility & maintenance management", "Tenant & resident support", "Security & compliance", "Asset performance reporting"],
+  },
+];
