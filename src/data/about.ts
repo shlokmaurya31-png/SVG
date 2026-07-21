@@ -3,7 +3,7 @@ import type { CoreValue, Achievement } from "@/types/content";
 export const aboutHero = {
   eyebrow: "Our Story",
   headline: "Three decades of intent, poured into concrete.",
-  image: "/images/about-hero.jpg",
+  image: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?q=80&w=1600&auto=format&fit=crop",
 };
 
 export const story = {
@@ -13,7 +13,7 @@ export const story = {
     "From the first plaza in Bulandshahr to the twin towers now rising in Alpha-2, every SVG address has carried the same discipline — sound land acquisition, honest design, and a construction schedule we hold ourselves to without exception.",
     "Today, Greater Noida and Noida carry twelve delivered SVG landmarks and four more underway — each one a continuation of the same founding promise: On Time. Every Time.",
   ],
-  image: "/images/about-facade.jpg",
+  image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1600&auto=format&fit=crop",
 };
 
 export const missionVision = {

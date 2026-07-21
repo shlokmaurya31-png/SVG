@@ -37,7 +37,7 @@ export const featuredProject: Project = {
   type: "Commercial Mixed-Use",
   status: "Under Construction",
   area: "215,000 sq ft each tower",
-  image: "/images/project-townsquare.jpg",
+  image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=1600&auto=format&fit=crop",
   description:
     "Twin landmark towers reimagining commercial life in Greater Noida — retail, F&B and premium office suites orchestrated around a shared civic plaza.",
 };
@@ -51,7 +51,7 @@ export const projects: Project[] = [
     type: "Commercial Mixed-Use",
     status: "Under Construction",
     area: "6,098 sqm",
-    image: "/images/project-galleria.jpg",
+    image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=1600&auto=format&fit=crop",
     description: "A refined address for retail and hospitality overlooking the city's green corridor.",
   },
   {
@@ -61,7 +61,7 @@ export const projects: Project[] = [
     type: "Commercial Mixed-Use",
     status: "Under Construction",
     area: "12,573 sqm",
-    image: "/images/project-plaza.jpg",
+    image: "https://images.unsplash.com/photo-1444723121867-7a241cacace9?q=80&w=1600&auto=format&fit=crop",
     description: "A next-generation civic and commercial hub at the heart of Greater Noida's growth corridor.",
   },
   {
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     location: "Knowledge Park-2, Greater Noida",
     type: "Retail & Entertainment",
     status: "Delivered",
-    image: "/images/project-expo.jpg",
+    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1600&auto=format&fit=crop",
     description: "Home to Miraj Cinema — a world-class entertainment and retail destination.",
   },
   {
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     location: "Sector-131, Noida",
     type: "Retail",
     status: "Delivered",
-    image: "/images/gallery-interior1.jpg",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop",
     description: "An elevated retail experience serving one of Noida's most connected sectors.",
   },
   {
@@ -88,7 +88,7 @@ export const projects: Project[] = [
     location: "Sector-P3, Greater Noida",
     type: "Residential",
     status: "Delivered",
-    image: "/images/project-heights.jpg",
+    image: "https://images.unsplash.com/photo-1571055107559-3e67626fa8be?q=80&w=1600&auto=format&fit=crop",
     description: "Considered residences built on the promise of quality and timely handover.",
   },
   {
@@ -97,7 +97,7 @@ export const projects: Project[] = [
     location: "Bulandshahr",
     type: "Residential",
     status: "Delivered",
-    image: "/images/project-residency.jpg",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
     description: "A residential community grounded in craftsmanship and lasting value.",
   },
   {
@@ -106,7 +106,7 @@ export const projects: Project[] = [
     location: "Bulandshahr",
     type: "Industrial",
     status: "Delivered",
-    image: "/images/project-warehouse.jpg",
+    image: "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=1600&auto=format&fit=crop",
     description: "Large-format logistics infrastructure engineered for scale and efficiency.",
   },
 ];
@@ -144,25 +144,25 @@ export const values = [
     id: "integrity",
     title: "Integrity",
     body: "Every commitment we make is a promise we intend to keep — in contracts, in construction, and in every conversation with the families and businesses who trust us.",
-    image: "/images/value-integrity.jpg",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=1600&auto=format&fit=crop",
   },
   {
     id: "quality",
     title: "Quality",
     body: "From foundation to finish, our developments are held to a standard that outlasts trends — materials, craftsmanship and design built for decades, not just delivery day.",
-    image: "/images/value-quality.jpg",
+    image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop",
   },
   {
     id: "on-time",
     title: "On-Time Delivery",
     body: "\"On Time. Every Time.\" isn't a tagline — it's the operating discipline behind every one of our twelve delivered landmarks.",
-    image: "/images/value-ontime.jpg",
+    image: "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop",
   },
   {
     id: "transparency",
     title: "Transparency",
     body: "Honest communication from booking to handover and beyond — because trust, once built, is the only foundation worth building on.",
-    image: "/images/value-transparency.jpg",
+    image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&w=1600&auto=format&fit=crop",
   },
 ];
 
@@ -170,13 +170,13 @@ export const team = [
   {
     name: "Ankur Mittal",
     role: "Chairman & Managing Director",
-    image: "/images/team-1.jpg",
+    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1600&auto=format&fit=crop",
     bio: "Sets the vision behind Shri Vinayaka Group's expansion — steering the Group's commitment to ethical, on-time development across Greater Noida.",
   },
   {
     name: "Neeraj Mittal",
     role: "Managing Director",
-    image: "/images/team-2.jpg",
+    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=1600&auto=format&fit=crop",
     bio: "Leads execution across SVG's portfolio, translating the Group's promise of quality and transparency into every project delivered.",
   },
 ];

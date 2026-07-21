@@ -43,7 +43,7 @@ export const metadata: Metadata = {
       "A premium real estate developer in Greater Noida delivering landmark commercial, retail and residential developments — On Time, Every Time.",
     url: "https://svgrealty.in",
     siteName: "SVG Realty",
-    images: ["/images/hero-tower.jpg"],
+    images: ["https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop"],
     locale: "en_IN",
     type: "website",
   },
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SVG Realty — Building Tomorrow's Landmarks",
     description: "Premium real estate developer in Greater Noida. On Time. Every Time.",
-    images: ["/images/hero-tower.jpg"],
+    images: ["https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop"],
   },
 };
 

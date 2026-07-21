@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Media — SVG Realty",
     description: "News, press releases, blog posts and events from SVG Realty.",
-    images: ["/images/media-press.jpg"],
+    images: ["https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1600&auto=format&fit=crop"],
   },
 };
 
@@ -25,7 +25,7 @@ export default function MediaPage() {
         eyebrow="Newsroom"
         title="Updates from every SVG address."
         subtitle="Construction milestones, press releases, and perspective on Greater Noida's real estate market."
-        image="/images/media-press.jpg"
+        image="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1600&auto=format&fit=crop"
         imageAlt="SVG Realty media and press"
         height="compact"
       />

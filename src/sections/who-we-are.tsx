@@ -47,7 +47,7 @@ export function WhoWeAre() {
             <RevealMask className="aspect-[4/5] w-full">
               <motion.div style={{ y: imageY }} className="relative h-[115%] w-full">
                 <Image
-                  src="/images/about-facade.jpg"
+                  src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1600&auto=format&fit=crop"
                   alt="SVG Realty architectural facade detail"
                   fill
                   sizes="(min-width: 1024px) 40vw, 100vw"

@@ -7,11 +7,11 @@ import { Reveal } from "@/components/animations/reveal";
 import { milestones } from "@/lib/data";
 
 const BG_IMAGES = [
-  "/images/project-expo.jpg",
-  "/images/project-warehouse.jpg",
-  "/images/gallery-interior1.jpg",
-  "/images/project-heights.jpg",
-  "/images/project-townsquare.jpg",
+  "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1571055107559-3e67626fa8be?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=1600&auto=format&fit=crop",
 ];
 
 export function Timeline() {

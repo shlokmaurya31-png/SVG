@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Projects — SVG Realty",
     description: "Commercial, residential, mixed-use and industrial developments across Greater Noida and Noida.",
-    images: ["/images/project-townsquare.jpg"],
+    images: ["https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=1600&auto=format&fit=crop"],
   },
 };
 
@@ -22,7 +22,7 @@ export default function ProjectsPage() {
         eyebrow="The Portfolio"
         title="Landmarks, delivered and underway."
         subtitle="Twelve developments delivered. Four more under construction. Every one built on the same promise."
-        image="/images/project-townsquare.jpg"
+        image="https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=1600&auto=format&fit=crop"
         imageAlt="SVG Realty project portfolio"
       />
       <Suspense fallback={null}>

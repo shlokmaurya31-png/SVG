@@ -16,13 +16,13 @@ const categoryMap: Record<string, ProjectType> = {
 };
 
 const galleryPool = [
-  "/images/project-townsquare.jpg",
-  "/images/project-galleria.jpg",
-  "/images/project-plaza.jpg",
-  "/images/project-expo.jpg",
-  "/images/gallery-interior1.jpg",
-  "/images/about-facade.jpg",
-  "/images/service-leasing.jpg",
+  "https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1444723121867-7a241cacace9?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1600&auto=format&fit=crop",
 ];
 
 function galleryFor(index: number, primary: string): string[] {

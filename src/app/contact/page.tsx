@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact — SVG Realty",
     description: "Reach our team for sales, leasing, investment advisory or media enquiries.",
-    images: ["/images/value-transparency.jpg"],
+    images: ["https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&w=1600&auto=format&fit=crop"],
   },
 };
 
@@ -21,7 +21,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Get In Touch"
         title="Let's talk specifics."
-        image="/images/value-transparency.jpg"
+        image="https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&w=1600&auto=format&fit=crop"
         imageAlt="Contact SVG Realty"
         height="compact"
       />

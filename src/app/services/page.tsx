@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Services — SVG Realty",
     description: "Land acquisition, project development, construction, leasing, advisory and property management.",
-    images: ["/images/service-construction.jpg"],
+    images: ["https://images.unsplash.com/photo-1541976590-713941681591?q=80&w=1600&auto=format&fit=crop"],
   },
 };
 
@@ -21,7 +21,7 @@ export default function ServicesPage() {
         eyebrow="What We Do"
         title="Six disciplines. One standard."
         subtitle="From the first land survey to the last tenant fit-out, every stage of a landmark's life is handled in-house — to the same promise."
-        image="/images/service-construction.jpg"
+        image="https://images.unsplash.com/photo-1541976590-713941681591?q=80&w=1600&auto=format&fit=crop"
         imageAlt="SVG Realty services"
         height="compact"
       />

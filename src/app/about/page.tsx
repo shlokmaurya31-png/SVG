@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About SVG Realty",
     description: "The story, mission and leadership behind Shri Vinayaka Group's twelve delivered landmarks.",
-    images: ["/images/about-hero.jpg"],
+    images: ["https://images.unsplash.com/photo-1519501025264-65ba15a82390?q=80&w=1600&auto=format&fit=crop"],
   },
 };
 

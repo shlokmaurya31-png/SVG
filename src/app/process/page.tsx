@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Our Process — SVG Realty",
     description: "Discovery, planning, design, execution, delivery and support.",
-    images: ["/images/value-quality.jpg"],
+    images: ["https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop"],
   },
 };
 
@@ -21,7 +21,7 @@ export default function ProcessPage() {
         eyebrow="How We Build"
         title="Six stages. Zero shortcuts."
         subtitle="Every SVG development moves through the same disciplined process — the reason our schedules hold."
-        image="/images/value-quality.jpg"
+        image="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop"
         imageAlt="SVG Realty development process"
         height="compact"
       />

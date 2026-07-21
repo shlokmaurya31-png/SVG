@@ -23,7 +23,7 @@ export function Hero() {
     <section ref={ref} className="relative h-[100svh] w-full overflow-hidden bg-ink">
       <motion.div style={{ scale: imageScale, opacity: imageOpacity }} className="absolute inset-0">
         <Image
-          src="/images/hero-tower.jpg"
+          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop"
           alt="SVG Realty landmark architecture at dusk"
           fill
           priority

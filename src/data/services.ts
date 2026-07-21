@@ -7,7 +7,7 @@ export const services: ServiceItem[] = [
     title: "Land Acquisition",
     summary: "Identifying the ground worth building on.",
     body: "Every SVG landmark begins years before the first foundation is poured — with rigorous due diligence on title, zoning, connectivity and long-term growth corridors across Greater Noida and Noida.",
-    image: "/images/value-integrity.jpg",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=1600&auto=format&fit=crop",
     points: ["Title & legal due diligence", "Zoning & FAR analysis", "Growth-corridor mapping", "Authority liaison (GNIDA / Noida Authority)"],
   },
   {
@@ -16,7 +16,7 @@ export const services: ServiceItem[] = [
     title: "Project Development",
     summary: "Turning approved land into an approved vision.",
     body: "Our development team translates market research and architectural planning into a project brief that balances commercial viability with design integrity — before a single drawing is finalized.",
-    image: "/images/service-leasing.jpg",
+    image: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1600&auto=format&fit=crop",
     points: ["Feasibility & market study", "Master planning", "Architect & consultant selection", "Statutory approvals"],
   },
   {
@@ -25,7 +25,7 @@ export const services: ServiceItem[] = [
     title: "Construction",
     summary: "Where 'On Time. Every Time.' is proven.",
     body: "Execution is monitored on a weekly cadence against a published schedule. Materials, contractors and site safety are held to a single standard across every SVG site — no exceptions for scale.",
-    image: "/images/service-construction.jpg",
+    image: "https://images.unsplash.com/photo-1541976590-713941681591?q=80&w=1600&auto=format&fit=crop",
     points: ["Weekly schedule audits", "Quality & safety compliance", "Vendor & material certification", "RERA-aligned reporting"],
   },
   {
@@ -34,7 +34,7 @@ export const services: ServiceItem[] = [
     title: "Commercial Leasing",
     summary: "Filling landmarks with the right tenants.",
     body: "From India Expo Plaza's retail and entertainment mix to the office suites at SVG Town Square, our leasing team curates a tenant fabric designed to keep every development thriving long after handover.",
-    image: "/images/gallery-interior1.jpg",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop",
     points: ["Tenant curation & mix planning", "Lease structuring & negotiation", "Fit-out coordination", "Ongoing occupancy management"],
   },
   {
@@ -43,7 +43,7 @@ export const services: ServiceItem[] = [
     title: "Investment Advisory",
     summary: "Guidance built on twelve delivered addresses.",
     body: "We advise investors and homebuyers with the same transparency we build with — clear timelines, realistic returns, and honest answers about risk, backed by a track record you can visit in person.",
-    image: "/images/media-press.jpg",
+    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1600&auto=format&fit=crop",
     points: ["Portfolio & timing guidance", "Transparent pricing & payment plans", "RERA documentation support", "Post-investment reporting"],
   },
   {
@@ -52,7 +52,7 @@ export const services: ServiceItem[] = [
     title: "Property Management",
     summary: "The promise doesn't end at handover.",
     body: "Facility upkeep, tenant support and asset performance are managed in-house after delivery — because a landmark's reputation is built in the years after the ribbon is cut, not just on launch day.",
-    image: "/images/careers-office.jpg",
+    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1600&auto=format&fit=crop",
     points: ["Facility & maintenance management", "Tenant & resident support", "Security & compliance", "Asset performance reporting"],
   },
 ];

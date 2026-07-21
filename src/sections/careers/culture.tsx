@@ -34,7 +34,7 @@ export function Culture() {
           <RevealMask className="aspect-[4/3] w-full">
             <motion.div style={{ y: imageY }} className="relative h-[115%] w-full">
               <Image
-                src="/images/careers-culture.jpg"
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop"
                 alt="SVG Realty team collaborating"
                 fill
                 sizes="(min-width: 1024px) 45vw, 100vw"
